@@ -1,0 +1,16 @@
+match_id,inning,over,ball,batter,bowler,batsman_runs
+1,1,1,1,Rohit Sharma,Deepak Chahar,4
+1,1,1,2,Rohit Sharma,Deepak Chahar,6
+1,1,2,1,Suresh Raina,Jasprit Bumrah,2
+2,1,1,1,V Kohli,Sunil Narine,4
+2,1,1,2,V Kohli,Sunil Narine,1
+3,1,1,1,Shikhar Dhawan,Trent Boult,3
+3,1,2,1,Shikhar Dhawan,Trent Boult,4
+4,1,1,1,MS Dhoni,Yuzvendra Chahal,6
+4,1,1,2,MS Dhoni,Yuzvendra Chahal,2
+5,1,1,1,Jos Buttler,Arshdeep Singh,4
+6,1,1,1,Virat Kohli,Jasprit Bumrah,6
+7,1,1,1,Hardik Pandya,Yuzvendra Chahal,2
+8,1,1,1,KL Rahul,Deepak Chahar,4
+9,1,1,1,Rohit Sharma,Maheesh Theekshana,6
+10,1,1,1,Faf du Plessis,Mohammed Shami,4

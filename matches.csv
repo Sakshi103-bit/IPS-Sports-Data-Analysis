@@ -1,0 +1,11 @@
+match_id,season,team1,team2,winner,venue
+1,2019,MI,CSK,MI,Wankhede Stadium
+2,2019,RCB,KKR,KKR,Chinnaswamy Stadium
+3,2020,MI,DC,MI,Dubai Stadium
+4,2020,CSK,RCB,RCB,Dubai Stadium
+5,2021,RR,PBKS,RR,Mumbai Stadium
+6,2021,MI,RCB,RCB,Chennai Stadium
+7,2022,GT,RR,GT,Ahmedabad Stadium
+8,2022,LSG,CSK,LSG,Pune Stadium
+9,2023,MI,CSK,CSK,Wankhede Stadium
+10,2023,RCB,GT,GT,Chinnaswamy Stadium
